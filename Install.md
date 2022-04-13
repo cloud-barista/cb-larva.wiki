@@ -2,8 +2,12 @@
 cb-network system의 컴포넌트를 설치 및 구동하기 위한 가이드 입니다. (버전: v0.0.12)
 
 cb-network system은 네트워크 제어 영역(Control plane)과 데이터 영역(Data plane)으로 구성되어 있습니다. 따라서, 이후 내용은 Control plane과 Data plane으로 나누어 설명하겠습니다.
-- Control plane 컴포넌트: cb-network controller, cb-network service, cb-network admin-web
-- Data plane 컴포넌트: cb-network agent
+- Control plane 컴포넌트: 
+   - cb-network controller, 
+   - cb-network service, 
+   - cb-network admin-web
+- Data plane 컴포넌트: 
+   - cb-network agent
 
 비고 - 각 컴포넌트는 독립된 노드(PC, VM, 등)에서 구동 가능합니다. 본 가이드 에서는 복잡한 설명을 생략하고자 Control plane 컴포넌트를 한 노드에 구성했습니다.
 
@@ -11,10 +15,10 @@ cb-network system은 네트워크 제어 영역(Control plane)과 데이터 영�
 cb-network system의 각 컴포넌트를 설치하기 전에, 아래 사항을 참고하십시오.
 
 #### 1. 지원 플랫폼(Supported platforms)
-| Architecture | Operating system | Distribution | Version |        Note        |
-|:------------:|:----------------:|:------------:|:-------:|:------------------:|
-|     AMD64    |       Linux      |    Ubuntu    |  18.04  |                    |
-|     AMD64    |       Linux      |    CentOS    |   7.9   | Only for the agent |
+| Architecture | Operating system | Distribution | Version |           Note            |
+|:------------:|:----------------:|:------------:|:-------:|:-------------------------:|
+|     AMD64    |       Linux      |    Ubuntu    |  18.04  |                           |
+|     AMD64    |       Linux      |    CentOS    |   7.9   | Tested only for the agent |
 
 #### 2. VM 3대 준비
 - VM 1: Control plane 컴포넌트 설치 및 구동
