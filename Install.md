@@ -41,28 +41,30 @@ source go-installation.sh '1.17.6'
 - On Ubuntu
 ```bash
 sudo apt update -y
-sudo apt install git unzip make gcc -y
+sudo apt install git unzip make gcc tree -y
 ```
 
 #### 2. 소스코드 가져오기
 아래 두 가지 방법 중 선호하는 방식으로 진행 할 수 있습니다.
 - Download the CB-Larva repo as a zip file and unzip it
 ```
+cd ~
 wget -c https://github.com/cloud-barista/cb-larva/archive/refs/tags/v0.0.12.zip -O cb-larva.zip
 unzip cb-larva.zip
 ```
 
 - Clone the repo
 ```
-git clone -b v0.0.12 https://github.com/cloud-barista/cb-larva.git
+cd ~
+git clone https://github.com/cloud-barista/cb-larva.git
 cb cb-larva
 git checkout tags/v0.0.12 -b v0.0.12
 ```
 
 #### 3. 빌드 스크립트 실행
 ```
-cd cb-larva
-source ./build.sh
+cb ~/cb-larva
+./build.sh
 ```
 `bin` 디렉토리에 실행파일 및 설정파일이 복사 됩니다.
 
@@ -107,7 +109,7 @@ git checkout tags/v3.5.0 -b v3.5.0
 ##### 새로운 터미널 실행
 ##### cb-network ontroller 실행
 ```
-cd ${CBLARVA_ROOT}/bin
+cd ~/cb-larva/bin
 sudo ./controller
 ```
 
@@ -115,7 +117,7 @@ sudo ./controller
 ##### 새로운 터미널 실행
 ##### cb-network service 실행
 ```
-cd ${CBLARVA_ROOT}/bin
+cd ~/cb-larva/bin
 sudo ./service
 ```
 
@@ -123,7 +125,7 @@ sudo ./service
 ##### 새로운 터미널 실행
 ##### cb-network admin-web 실행
 ```
-cd ${CBLARVA_ROOT}/bin
+cd ~/cb-larva/bin
 sudo ./admin-web
 ```
 
