@@ -107,7 +107,7 @@ git checkout tags/v3.5.0 -b v3.5.0
 
 #### 2. cb-network controller 구동
 ##### 새로운 터미널 실행
-##### cb-network ontroller 실행
+##### cb-network controller 실행
 ```
 cd ~/cb-larva/bin
 sudo ./controller
