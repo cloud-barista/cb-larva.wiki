@@ -15,7 +15,7 @@ Note - It's under development.
 
 CB-Larva provides Go API based on gRPC. <ins>Protocol buffers for Go</ins> are mainly provided as <ins>**Go API**</ins>. A user can generate protocol buffers suitable for the user's programming language.
 
-See [the Go API's protocol documentation](https://github.com/cloud-barista/cb-larva/blob/main/poc-cb-net/docs/cloud-barista-network-service.md)
+See [Go API's protocol documentation](https://github.com/cloud-barista/cb-larva/blob/main/poc-cb-net/docs/cloud-barista-network-service.md)
 
 Note - This document is auto-generated from protos by `protoc-gen-doc` - [Link](https://github.com/pseudomuto/protoc-gen-doc).
 
