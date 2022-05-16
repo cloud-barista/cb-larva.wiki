@@ -1,5 +1,5 @@
 ## 컨테이너 기반 설치 가이드
-cb-network system의 컴포넌트를 설치 및 구동하기 위한 가이드 입니다. (버전: v0.0.12)
+cb-network system의 컴포넌트를 설치 및 구동하기 위한 가이드 입니다. (버전: v0.0.14)
 
 cb-network system의 네트워크 제어 영역(Control plane)을 컨테이너 기반으로 구동하는 방법에 대하여 설명 합니다. 데이터 영역(Data plane)은 pre-built binary를 통해 구동 됩니다.
 
@@ -46,13 +46,13 @@ sudo apt install git unzip vim -y
 ```
 
 #### 2. 소스코드 가져오기
-비고 - Public container registry에 v0.0.12에 해당하는 컨테이너 이미지가 없습니다. 소스코드를 기반으로 컨테이너 이미지를 빌드합니다. 
+비고 - Public container registry에 v0.0.14에 해당하는 컨테이너 이미지가 없습니다. 소스코드를 기반으로 컨테이너 이미지를 빌드합니다. 
 
 아래 두 가지 방법 중 선호하는 방식으로 진행 할 수 있습니다.
 - Download the CB-Larva repo as a zip file and unzip it
 ```
 cd ~
-wget -c https://github.com/cloud-barista/cb-larva/archive/refs/tags/v0.0.12.zip -O cb-larva.zip
+wget -c https://github.com/cloud-barista/cb-larva/archive/refs/tags/v0.0.14.zip -O cb-larva.zip
 unzip cb-larva.zip
 ```
 
@@ -61,7 +61,7 @@ unzip cb-larva.zip
 cd ~
 git clone https://github.com/cloud-barista/cb-larva.git
 cb cb-larva
-git checkout tags/v0.0.12 -b v0.0.12
+git checkout tags/v0.0.14 -b v0.0.14
 ```
 
 #### 3. Volume 및 설정파일 준비
@@ -69,8 +69,8 @@ git checkout tags/v0.0.12 -b v0.0.12
 cb ~/cb-larva
 mkdir -p container-volume/cb-network/config
 mkdir -p container-volume/cb-network/etcd
-cp ~/cb-larva/poc-cb-net/config/template-config.yaml ~/cb-larva/container-volume/cb-network/config/config.yaml
-cp ~/cb-larva/poc-cb-net/config/template-log_conf.yaml ~/cb-larva/container-volume/cb-network/config/log_conf.yaml
+sudo cp ~/cb-larva/poc-cb-net/config/template-config.yaml ~/cb-larva/container-volume/cb-network/config/config.yaml
+sudo cp ~/cb-larva/poc-cb-net/config/template-log_conf.yaml ~/cb-larva/container-volume/cb-network/config/log_conf.yaml
 ```
 
 ##### config.yaml 수정
@@ -125,7 +125,7 @@ VM 2와 3에서 아래 과정을 반복 수행하십시오.
 - 아래 PUBLIC_IP를 Control plane의 Public IP로 치환 하십시오.
 - 아래 CLADNET_ID를 cb-network admin-web에서 발급 받은 ID로 치환 하십시오.
 ```
-wget https://raw.githubusercontent.com/cloud-barista/cb-larva/v0.0.12/poc-cb-net/scripts/1.deploy-cb-network-agent.sh -O ~/1.deploy-cb-network-agent.sh
-chmod +x ~/1.deploy-cb-network-agent.sh
-source ~/1.deploy-cb-network-agent.sh '["PUBLIC_IP:2379"]' CLADNET_ID
+wget https://raw.githubusercontent.com/cloud-barista/cb-larva/v0.0.14/poc-cb-net/scripts/deploy-the-released-cb-network-agent.sh -O ~/deploy-the-released-cb-network-agent.sh
+chmod +x ~/deploy-the-released-cb-network-agent.sh
+source ~/deploy-the-released-cb-network-agent.sh '["PUBLIC_IP:2379"]' CLADNET_ID
 ```
