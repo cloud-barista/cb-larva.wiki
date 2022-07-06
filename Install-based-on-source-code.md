@@ -1,5 +1,5 @@
 ## 설치 가이드
-cb-network system의 컴포넌트를 설치 및 구동하기 위한 가이드 입니다. (버전: v0.0.12)
+cb-network system의 컴포넌트를 설치 및 구동하기 위한 가이드 입니다. (버전: v0.0.15)
 
 cb-network system은 네트워크 제어 영역(Control plane)과 데이터 영역(Data plane)으로 구성되어 있습니다. 따라서, 이후 내용은 Control plane과 Data plane으로 나누어 설명하겠습니다.
 - Control plane 컴포넌트: 
@@ -49,7 +49,7 @@ sudo apt install git unzip make gcc tree -y
 - Download the CB-Larva repo as a zip file and unzip it
 ```
 cd ~
-wget -c https://github.com/cloud-barista/cb-larva/archive/refs/tags/v0.0.12.zip -O cb-larva.zip
+wget -c https://github.com/cloud-barista/cb-larva/archive/refs/tags/v0.0.15.zip -O cb-larva.zip
 unzip cb-larva.zip
 ```
 
@@ -58,7 +58,7 @@ unzip cb-larva.zip
 cd ~
 git clone https://github.com/cloud-barista/cb-larva.git
 cb cb-larva
-git checkout tags/v0.0.12 -b v0.0.12
+git checkout tags/v0.0.15 -b v0.0.15
 ```
 
 #### 3. 빌드 스크립트 실행
@@ -145,7 +145,7 @@ VM 2와 3에서 아래 과정을 반복 수행하십시오.
 - 아래 PUBLIC_IP를 Control plane의 Public IP로 치환 하십시오.
 - 아래 CLADNET_ID를 cb-network admin-web에서 발급 받은 ID로 치환 하십시오.
 ```
-wget https://raw.githubusercontent.com/cloud-barista/cb-larva/v0.0.12/poc-cb-net/scripts/1.deploy-cb-network-agent.sh -O ~/1.deploy-cb-network-agent.sh
-chmod +x ~/1.deploy-cb-network-agent.sh
-source ~/1.deploy-cb-network-agent.sh '["PUBLIC_IP:2379"]' CLADNET_ID
+wget https://raw.githubusercontent.com/cloud-barista/cb-larva/v0.0.15/poc-cb-net/scripts/deploy-the-released-cb-network-agent.sh -O ~/deploy-the-released-cb-network-agent.sh
+chmod +x ~/deploy-the-released-cb-network-agent.sh
+source ~/deploy-the-released-cb-network-agent.sh '["PUBLIC_IP:2379"]' CLADNET_ID
 ```
