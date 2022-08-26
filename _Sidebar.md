@@ -11,6 +11,9 @@
 ### User interface
 - [APIs/Libs](User-Interface)
 
+### Developer guide
+- [Distributed logging by ELK Stack](https://github.com/cloud-barista/cb-coffeehouse/blob/main/docs/Distributed-logging-by-ELK-Stack.md)
+
 ### Usecase
 - [A step-by-step tutorial to deploy a single Kubernetes cluster on Multi cloud](https://github.com/cloud-barista/cb-coffeehouse/wiki/A-step-by-step-tutorial-to-deploy-a-single-Kubernetes-cluster-on-Multi-cloud)
 
