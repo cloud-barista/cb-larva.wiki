@@ -19,6 +19,6 @@ Cloud-Barista에서는 Guest OS (VM Image) 지원 범위를 점차 확대해나�
 
 
 ## Recommended for cb-network controller, service, and admin-web
-실행 및 테스트를 위한 추천 환경(Container 배포 예정):
-- OS: Ubuntu 18.04+
-- Go 1.17+
+실행 및 테스트를 위한 추천 환경(GHCR에 Container image 배포 예정):
+- OS: Ubuntu 20.04+
+- Go 1.19+

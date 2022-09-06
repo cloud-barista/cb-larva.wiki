@@ -25,10 +25,10 @@ cb-network system의 각 컴포넌트를 설치하기 전에, 아래 사항을 �
 - VM 2, 3: Data plane 컴포넌트 설치 및 구동
 
 #### 3. Go 설치 on VM 1
-각 컴포넌트를 빌드하기 위해 Go version 1.17.6을 필요로 합니다.
+각 컴포넌트를 빌드하기 위해 Go version 1.19를 필요로 합니다.
 ```bash
 wget https://raw.githubusercontent.com/cloud-barista/cb-coffeehouse/master/scripts/golang/go-installation.sh
-source go-installation.sh '1.17.6'
+source go-installation.sh '1.19'
 ```
 참고: [Go Setup Script](https://github.com/cloud-barista/cb-coffeehouse/tree/master/scripts/golang)
 
